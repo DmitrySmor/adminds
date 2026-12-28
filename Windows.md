@@ -63,6 +63,12 @@ winget install -e --scope machine --id sylikc.JPEGView
 --source msstore - приложение из Microsoft Store\
 --source winget - из основного источника winget
 
+## Сброс и переустанавливает Microsoft Store
+
+```
+wsreset -i
+```
+
 ### сайт для поиска пакетов
 
 https://winstall.app
